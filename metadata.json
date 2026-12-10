@@ -1,0 +1,6 @@
+{
+  "name": "Pitchers",
+  "description": "Clean minimalist login page for Pitchers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
